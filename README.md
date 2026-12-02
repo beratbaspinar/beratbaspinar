@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" alt="Berat Başpınar — Machine Learning Engineer" width="100%" />
 </div>
 
-I build applied machine learning systems, with a focus on reliable evaluation, computer vision and intelligent automation. My interests span predictive modeling, LLM systems and edge AI.
+Hi, I'm Berat! I'm a Machine Learning Engineer with a B.Sc. in Electrical and Electronics Engineering. I enjoy building practical AI systems and working on computer vision, predictive modeling, and large language models. I'm passionate about turning research and new ideas into real-world solutions.
 
 ## Selected work
 
