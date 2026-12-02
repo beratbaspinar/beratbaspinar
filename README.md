@@ -1,7 +1,7 @@
 <!-- GIF source: https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub (Animated Hello and Molecules dance) -->
 
 <p align="center">
-  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/9be4d344-6782-461a-b5a6-32a07bf7b34e" width="280" alt="Hello in multiple languages" />
+  <img src="./assets/hello-banner.gif" width="280" alt="Hello in multiple languages" />
 </p>
 
 <img align="right" src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/7b282ec6-fcc3-4600-90a7-2c3140549f58" width="180" alt="Animation of connected molecules" />
