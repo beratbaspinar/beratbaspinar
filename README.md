@@ -1,6 +1,16 @@
-<div align="center">
-  <img src="assets/banner.svg" alt="Berat Başpınar — Machine Learning Engineer" width="100%" />
-</div>
+<img align="right" width="240" src="https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif" alt="Night Chill — animated developer workspace" />
+
+<h1>Berat Başpınar</h1>
+
+<strong>Machine Learning · Computer Vision · LLM Systems</strong>
+
+<p><em>“All models are wrong, but some are useful.”</em><br />
+— George E. P. Box</p>
+
+<br clear="right" />
+
+<!-- GIF source: https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub#work-culture-hd-visuals- -->
+
 
 Hi, I'm Berat! I'm a Machine Learning Engineer with a B.Sc. in Electrical and Electronics Engineering. I enjoy building practical AI systems and working on computer vision, predictive modeling, and large language models. I'm passionate about turning research and new ideas into real-world solutions.
 
