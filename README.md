@@ -1,0 +1,31 @@
+<div align="center">
+  <img src="assets/banner.svg" alt="Berat Başpınar — Machine Learning Engineer" width="100%" />
+</div>
+
+I build applied machine learning systems, with a focus on reliable evaluation, computer vision and intelligent automation. My interests span predictive modeling, LLM systems and edge AI.
+
+## Selected work
+
+### [FlyRank — Search Content Decay](https://github.com/beratbaspinar/flyrank-ml-internship)
+Random Forest classification on 30,000 anonymized content records, with client-grouped validation and leakage-aware feature selection.
+
+**95.7% recall · 71.9% precision** on the capstone holdout.
+
+[Research paper](https://beratbaspinar.github.io/flyrank-ml-internship/) · [Notebook](https://github.com/beratbaspinar/flyrank-ml-internship/blob/main/work/notebooks/capstone.ipynb)
+
+### Freight Rate Prediction — ML Assessment
+Hybrid robust regression and LightGBM residual modeling, chronological backtesting and reproducible evaluation. **3.87% MAPE** on 28,890 forward-test rows; this is a development backtest, not an untouched holdout. Project details available subject to assessment sharing permissions.
+
+### [EdgeVision Scout](https://github.com/beratbaspinar/EdgeVision-Scout)
+An asynchronous research agent for discovering computer vision papers, checking repository health and identifying edge deployment frameworks. Includes a FastAPI backend, CLI and evaluation workflow.
+
+## Technical focus
+
+| Applied ML | Computer vision | AI systems |
+| --- | --- | --- |
+| Python · scikit-learn · LightGBM | OpenCV · YOLO · PyTorch | FastAPI · LLMs · RAG · Docker |
+| Feature engineering · Validation | Detection · Edge inference | Fine-tuning · Agent workflows |
+
+---
+
+Open to remote machine learning engineering opportunities.
