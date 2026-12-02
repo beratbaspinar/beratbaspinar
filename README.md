@@ -1,19 +1,23 @@
-<!-- GIF source: https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub#work-culture-hd-visuals- (Cool Stats on Laptop) -->
+<!-- GIF source: https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub (Animated Hello and Molecules dance) -->
 
 <p align="center">
-  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/0b335028-1d3d-4ee5-b5b3-a373d499be7e" width="200" height="200" alt="Animated purple laptop with charts on its screen" />
+  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/9be4d344-6782-461a-b5a6-32a07bf7b34e" width="280" alt="Hello in multiple languages" />
 </p>
 
-<h1 align="center">Berat Başpınar</h1>
+<img align="right" src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/7b282ec6-fcc3-4600-90a7-2c3140549f58" width="180" alt="Animation of connected molecules" />
 
-<p align="center">
+<h1>Berat Başpınar</h1>
+
+<p>
   <code>Machine Learning</code> &nbsp; <code>Computer Vision</code> &nbsp; <code>LLM Systems</code>
 </p>
 
-<p align="center">
+<p>
   <em>“All models are wrong, but some are useful.”</em><br />
   — George E. P. Box
 </p>
+
+<br clear="right" />
 
 Hi, I'm Berat! I'm a Machine Learning Engineer with a B.Sc. in Electrical and Electronics Engineering. I enjoy building practical AI systems and working on computer vision, predictive modeling, and large language models. I'm passionate about turning research and new ideas into real-world solutions.
 
