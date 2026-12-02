@@ -1,7 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
-<title id="title">Berat Başpınar — Machine Learning Engineer</title><desc id="desc">Dark navy engineering portfolio banner with a cyan technical mesh.</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b2d"/><stop offset="1" stop-color="#07101b"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#739cb5" stroke-opacity=".09"/></pattern></defs>
-<rect width="1200" height="310" rx="16" fill="url(#bg)"/><rect width="1200" height="310" rx="16" fill="url(#grid)"/><path d="M0 0H1200" stroke="#4dd9e7" stroke-width="5"/>
-<g stroke="#4dd9e7" fill="none" stroke-width="1.5" opacity=".45"><path d="M840 60L960 40L1090 90L1130 205L1010 265L865 220L805 140Z M840 60L1010 265L1090 90L865 220L960 40L1130 205L805 140L1090 90 M840 60L1130 205 M960 40L1010 265"/><circle cx="975" cy="150" r="112" stroke-dasharray="4 8"/></g>
-<g fill="#75e6ef"><circle cx="840" cy="60" r="5"/><circle cx="960" cy="40" r="5"/><circle cx="1090" cy="90" r="5"/><circle cx="1130" cy="205" r="5"/><circle cx="1010" cy="265" r="5"/><circle cx="865" cy="220" r="5"/><circle cx="805" cy="140" r="5"/></g>
-<g font-family="Arial, Helvetica, sans-serif"><text x="56" y="66" fill="#75e6ef" font-size="17" letter-spacing="4">APPLIED AI / ENGINEERING</text><text x="52" y="144" fill="#f0f5fa" font-size="64" font-weight="700">Berat Başpınar</text><text x="56" y="190" fill="#c2d0df" font-size="31">Machine Learning Engineer</text><path d="M56 216H695" stroke="#40536b"/><text x="56" y="254" fill="#75e6ef" font-size="16" letter-spacing="2">PREDICTIVE ML  /  COMPUTER VISION  /  LLM SYSTEMS</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Berat Başpınar — Machine Learning Engineer</title>
+<desc id="desc">An editorial typographic banner in warm ivory, ink black and orange.</desc>
+<rect width="1200" height="300" rx="12" fill="#f3f0e9"/>
+<path d="M851 24V276" stroke="#c8c4ba"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#242522">
+<text x="48" y="48" font-size="15" font-weight="600" letter-spacing="3">ENGINEERING / MACHINE LEARNING</text>
+<text x="43" y="145" font-size="78" font-weight="700" letter-spacing="-3.5">Berat</text>
+<text x="43" y="224" font-size="78" font-weight="700" letter-spacing="-3.5">Başpınar.</text>
+<text x="49" y="270" font-size="18" fill="#575851">Machine Learning Engineer</text>
+</g>
+<rect x="879" y="25" width="294" height="250" rx="4" fill="#252622"/>
+<g fill="none" stroke="#e2dfd5" stroke-width="2">
+<path d="M908 201L1126 201M908 201V69" opacity=".35"/>
+<path d="M908 184L946 171L978 185L1013 125L1050 142L1083 87L1126 67" stroke="#ece9df" stroke-linejoin="round"/>
+<path d="M908 154L946 150L978 130L1013 148L1050 108L1083 117L1126 96" stroke="#ed8458" stroke-linejoin="round" opacity=".9"/>
+<circle cx="1126" cy="67" r="4" fill="#ed8458" stroke="none"/>
+</g>
+<g font-family="monospace" font-size="11" fill="#d9d6ce" letter-spacing="1"><text x="908" y="52">BUILD / LEARN / ITERATE</text><text x="908" y="248">B.SC. / EEE</text><text x="1144" y="248" text-anchor="end" fill="#ed8458">01</text></g>
+</svg>
