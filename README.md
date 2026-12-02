@@ -1,16 +1,19 @@
-<img align="right" width="240" src="https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif" alt="Night Chill — animated developer workspace" />
+<!-- GIF source: https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub#work-culture-hd-visuals- (Cool Stats on Laptop) -->
 
-<h1>Berat Başpınar</h1>
+<p align="center">
+  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/0b335028-1d3d-4ee5-b5b3-a373d499be7e" width="200" height="200" alt="Animated purple laptop with charts on its screen" />
+</p>
 
-<strong>Machine Learning · Computer Vision · LLM Systems</strong>
+<h1 align="center">Berat Başpınar</h1>
 
-<p><em>“All models are wrong, but some are useful.”</em><br />
-— George E. P. Box</p>
+<p align="center">
+  <code>Machine Learning</code> &nbsp; <code>Computer Vision</code> &nbsp; <code>LLM Systems</code>
+</p>
 
-<br clear="right" />
-
-<!-- GIF source: https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub#work-culture-hd-visuals- -->
-
+<p align="center">
+  <em>“All models are wrong, but some are useful.”</em><br />
+  — George E. P. Box
+</p>
 
 Hi, I'm Berat! I'm a Machine Learning Engineer with a B.Sc. in Electrical and Electronics Engineering. I enjoy building practical AI systems and working on computer vision, predictive modeling, and large language models. I'm passionate about turning research and new ideas into real-world solutions.
 
